@@ -2,6 +2,8 @@ Welcome to the Afronom wiki!
 
 # Linky na užitočné zdroje
 
+## Micropython a raspberry piko
+
 https://www.tomshardware.com/news/raspberry-pi-pico-tutorials-pinout-everything-you-need-to-know
 
 https://www.tomshardware.com/how-to/buzzer-music-raspberry-pi-pico
@@ -14,3 +16,6 @@ https://projects.raspberrypi.org/en/projects/getting-started-with-the-pico
 
 https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-python-sdk.pdf
 
+## Hudba
+
+https://en.wikipedia.org/wiki/Articulation_(music)
