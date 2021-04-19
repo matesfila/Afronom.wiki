@@ -2,5 +2,13 @@ Welcome to the Afronom wiki!
 
 # Linky na užitočné zdroje
 
+https://www.tomshardware.com/news/raspberry-pi-pico-tutorials-pinout-everything-you-need-to-know
+
 https://www.tomshardware.com/how-to/buzzer-music-raspberry-pi-pico
+
+https://core-electronics.com.au/tutorials/how-to-setup-a-raspberry-pi-pico-and-code-with-thonny.html
+
+https://www.raspberrypi.org/documentation/rp2040/getting-started/#getting-started-with-micropython
+
+https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-python-sdk.pdf
 
