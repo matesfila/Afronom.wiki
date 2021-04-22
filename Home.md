@@ -16,6 +16,9 @@ https://projects.raspberrypi.org/en/projects/getting-started-with-the-pico
 
 https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-python-sdk.pdf
 
+https://datasheets.raspberrypi.org/pico/pico-datasheet.pdf
+
+
 ## Hudba
 
 https://en.wikipedia.org/wiki/Articulation_(music)
