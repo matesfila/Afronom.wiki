@@ -18,6 +18,13 @@ https://datasheets.raspberrypi.org/pico/raspberry-pi-pico-python-sdk.pdf
 
 https://datasheets.raspberrypi.org/pico/pico-datasheet.pdf
 
+## Micro:bit
+
+https://www.youtube.com/watch?v=324fTL0j2pk
+
+https://microbit-micropython.readthedocs.io/en/v2-docs/tutorials/introduction.html
+
+
 
 ## Hudba
 
