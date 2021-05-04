@@ -24,6 +24,7 @@ https://www.youtube.com/watch?v=324fTL0j2pk
 
 https://microbit-micropython.readthedocs.io/en/v2-docs/tutorials/introduction.html
 
+https://www.ucimeshardverom.sk/materialy/
 
 
 ## Hudba
