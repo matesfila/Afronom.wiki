@@ -26,6 +26,8 @@ https://microbit-micropython.readthedocs.io/en/v2-docs/tutorials/introduction.ht
 
 https://www.ucimeshardverom.sk/materialy/
 
+https://core-electronics.com.au/tutorials/micropython-workshop-for-microbit.html
+
 
 ## Hudba
 
