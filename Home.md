@@ -2,7 +2,11 @@ Welcome to the Afronom wiki!
 
 # Linky na užitočné zdroje
 
-## Micropython a raspberry piko
+## Micropython
+
+https://docs.micropython.org/en/latest/
+
+## Raspberry Pico
 
 https://www.tomshardware.com/news/raspberry-pi-pico-tutorials-pinout-everything-you-need-to-know
 
