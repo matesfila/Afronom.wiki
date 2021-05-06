@@ -24,6 +24,8 @@ https://microbit-micropython.readthedocs.io/en/v2-docs/tutorials/introduction.ht
 
 https://microbit.org/get-started/user-guide/overview/
 
+https://support.microbit.org/support/solutions
+
 https://www.youtube.com/watch?v=324fTL0j2pk
 
 https://www.ucimeshardverom.sk/materialy/
